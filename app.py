@@ -11,7 +11,8 @@ from generate_trace import generate
 
 st.set_page_config(page_title="CPU Cache Simulator", page_icon="⚡", layout="wide")
 
-BINARY_PATH = Path("./cache_sim")
+APP_DIR = Path(__file__).resolve().parent
+BINARY_PATH = Path("/tmp/cache_sim")
 
 
 @st.cache_resource
